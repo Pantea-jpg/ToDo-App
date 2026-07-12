@@ -1,0 +1,221 @@
+/* ---------- Tokens ---------- */
+:root {
+  --bg: #faf7f5;
+  --surface: #ffffff;
+  --ink: #4a4458;
+  --ink-soft: #8a8298;
+  --pink: #f6cfe0;
+  --lilac: #d9d3f0;
+  --mint: #cdeee0;
+  --peach: #fbe3c8;
+  --border: #ece6f5;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px 80px;
+  background: #805ccf5e;
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  width: 100%;
+  max-width: 560px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+  margin-bottom: 32px;
+  color: var(--ink);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--lilac);
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    background 0.12s ease;
+}
+
+.btn:hover {
+  background: var(--pink);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.large-btn {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  background: var(--mint);
+  margin-bottom: 20px;
+}
+
+.large-btn:hover {
+  background: var(--peach);
+}
+
+/* ---------- Task form ---------- */
+.task-form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(150, 130, 180, 0.08);
+}
+
+.task-form.hidden {
+  display: none;
+}
+
+.task-form-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-task-form-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 50%;
+  line-height: 0;
+  transition: background 0.12s ease;
+}
+
+.close-task-form-btn:hover {
+  background: var(--pink);
+}
+
+.close-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.close-icon path {
+  fill: var(--ink-soft) !important;
+}
+
+.task-form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin: 14px 0 6px;
+}
+
+.form-control {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  resize: vertical;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--lilac);
+  box-shadow: 0 0 0 3px rgba(217, 211, 240, 0.5);
+}
+
+.task-form-footer {
+  margin-top: 20px;
+}
+
+.task-form-footer .btn {
+  margin-bottom: 0;
+}
+
+/* ---------- Dialog ---------- */
+#confirm-close-dialog {
+  border: none;
+  border-radius: var(--radius);
+  padding: 24px;
+  background: var(--surface);
+  box-shadow: 0 8px 30px rgba(150, 130, 180, 0.2);
+}
+
+#confirm-close-dialog::backdrop {
+  background: rgba(74, 68, 88, 0.25);
+}
+
+.discard-message-text {
+  margin: 0 0 20px;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.confirm-close-dialog-btn-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ---------- Task list ---------- */
+#tasks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--peach);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+
+.task p {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.task p:last-of-type {
+  margin-bottom: 12px;
+}
+
+.task strong {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.task .btn {
+  margin-right: 8px;
+}
+
+.task .btn:last-child {
+  margin-right: 0;
+  background: var(--pink);
+}
+
+.task .btn:last-child:hover {
+  background: #f0b8d1;
+}
